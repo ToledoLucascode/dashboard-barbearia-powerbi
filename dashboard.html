@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Barbearia — Desempenho 2025</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #12081f; color: #f3e8ff; font-family: system-ui, sans-serif; padding: 24px; }
+  h1 { font-size: clamp(1.4rem, 4vw, 2.2rem); }
+  h1 span { color: #a855f7; }
+  p.sub { color: #b8a6d9; margin: 6px 0 20px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .card { background: #1d0f33; border: 1px solid #3b2160; border-radius: 14px; padding: 16px; }
+  .card span { display: block; color: #b8a6d9; font-size: .85rem; margin-bottom: 6px; }
+  .card strong { font-size: 1.35rem; color: #e9d5ff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+  .grafico { background: #1d0f33; border: 1px solid #3b2160; border-radius: 14px; padding: 10px; }
+  .grafico.largo { grid-column: 1 / -1; }
+  img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  footer { color: #b8a6d9; margin-top: 20px; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>💈 Dashboard <span>Barbearia</span> — Desempenho 2025</h1>
+<p class="sub">Projeto de portfólio de Lucas Toledo · dados fictícios gerados em Python · análise replicável no Power BI (ver README)</p>
+<section class="cards">
+<div class="card"><span>Faturamento total (2025)</span><strong>R$ 79.002,20</strong></div>
+<div class="card"><span>Lucro bruto</span><strong>R$ 63.053,20</strong></div>
+<div class="card"><span>Atendimentos</span><strong>1.527</strong></div>
+<div class="card"><span>Ticket médio</span><strong>R$ 51,74</strong></div>
+<div class="card"><span>Melhor mês</span><strong>12/2025 · R$ 8.453,30</strong></div>
+<div class="card"><span>Mais vendido</span><strong>Corte social (376x)</strong></div>
+<div class="card"><span>Melhor barbeiro</span><strong>Rafael · R$ 25.204,68</strong></div>
+<div class="card"><span>Pagamento principal</span><strong>Pix (43,9%)</strong></div>
+</section>
+<section class="grid">
+  <div class="grafico largo"><img src="imagens/faturamento_mensal.png" alt="Faturamento mensal"></div>
+  <div class="grafico"><img src="imagens/itens_mais_vendidos.png" alt="Itens mais vendidos"></div>
+  <div class="grafico"><img src="imagens/faturamento_barbeiro.png" alt="Faturamento por barbeiro"></div>
+  <div class="grafico"><img src="imagens/formas_pagamento.png" alt="Formas de pagamento"></div>
+</section>
+<footer>Serviços representam 89,5% do faturamento. Código e dados: gerar_dados.py · analise.py · dados/vendas_barbearia.csv</footer>
+</body>
+</html>

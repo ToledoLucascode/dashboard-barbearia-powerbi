@@ -1,0 +1,15 @@
+{
+  "faturamento_total": 79002.2,
+  "lucro_bruto": 63053.2,
+  "atendimentos": 1527,
+  "ticket_medio": 51.74,
+  "melhor_mes": "12/2025",
+  "faturamento_melhor_mes": 8453.3,
+  "item_mais_vendido": "Corte social",
+  "qtd_item_mais_vendido": 376,
+  "melhor_barbeiro": "Rafael",
+  "faturamento_melhor_barbeiro": 25204.68,
+  "pagamento_principal": "Pix",
+  "pct_pagamento_principal": 43.9,
+  "pct_servicos": 89.5
+}
