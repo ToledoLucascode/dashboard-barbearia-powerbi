@@ -1,0 +1,1528 @@
+data,item,categoria,barbeiro,forma_pagamento,valor,custo
+2025-01-02,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-01-03,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-01-03,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-01-03,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-01-03,Corte degradê,Serviço,Thiago,Pix,49.50,9.00
+2025-01-03,Corte degradê,Serviço,Rafael,Dinheiro,55.00,9.00
+2025-01-03,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-01-04,Barba,Serviço,Thiago,Cartão de crédito,36.00,6.00
+2025-01-04,Shampoo masculino,Produto,Rafael,Pix,34.90,16.00
+2025-01-04,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-01-04,Corte social,Serviço,Thiago,Dinheiro,45.00,8.00
+2025-01-04,Sobrancelha,Serviço,Diego,Cartão de crédito,22.50,3.00
+2025-01-04,Sobrancelha,Serviço,Diego,Pix,25.00,3.00
+2025-01-06,Corte + Barba,Serviço,Thiago,Pix,76.50,14.00
+2025-01-07,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-01-08,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-01-08,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-01-08,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-01-08,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-01-09,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-01-09,Corte + Barba,Serviço,Lucas,Pix,85.00,14.00
+2025-01-10,Balm pós-barba,Produto,Diego,Pix,44.90,20.00
+2025-01-10,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-01-10,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-01-11,Barba,Serviço,Lucas,Pix,44.00,6.00
+2025-01-11,Corte + Barba,Serviço,Thiago,Cartão de débito,93.50,14.00
+2025-01-11,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-01-11,Óleo para barba,Produto,Lucas,Cartão de débito,39.90,18.00
+2025-01-11,Barba,Serviço,Lucas,Pix,36.00,6.00
+2025-01-11,Barba,Serviço,Rafael,Pix,44.00,6.00
+2025-01-11,Corte social,Serviço,Lucas,Cartão de crédito,49.50,8.00
+2025-01-13,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-01-13,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-01-16,Pigmentação,Serviço,Thiago,Pix,77.00,22.00
+2025-01-16,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-01-16,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-01-16,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-01-17,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-01-17,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-01-17,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-01-17,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-01-18,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-01-18,Óleo para barba,Produto,Diego,Pix,43.89,18.00
+2025-01-18,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-01-18,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-01-18,Corte social,Serviço,Rafael,Cartão de débito,40.50,8.00
+2025-01-21,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-01-22,Corte degradê,Serviço,Diego,Cartão de débito,49.50,9.00
+2025-01-22,Barba,Serviço,Thiago,Cartão de crédito,36.00,6.00
+2025-01-23,Shampoo masculino,Produto,Rafael,Cartão de crédito,34.90,16.00
+2025-01-24,Sobrancelha,Serviço,Rafael,Pix,22.50,3.00
+2025-01-24,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-01-24,Corte + Barba,Serviço,Thiago,Cartão de crédito,93.50,14.00
+2025-01-25,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-01-25,Corte + Barba,Serviço,Rafael,Cartão de crédito,76.50,14.00
+2025-01-25,Pomada modeladora,Produto,Rafael,Dinheiro,54.89,24.00
+2025-01-25,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-01-25,Sobrancelha,Serviço,Rafael,Cartão de débito,25.00,3.00
+2025-01-28,Barba,Serviço,Rafael,Cartão de crédito,44.00,6.00
+2025-01-28,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-01-28,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-01-28,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-01-30,Corte degradê,Serviço,Lucas,Pix,60.50,9.00
+2025-01-31,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-01-31,Pomada modeladora,Produto,Rafael,Pix,49.90,24.00
+2025-01-31,Barba,Serviço,Thiago,Dinheiro,40.00,6.00
+2025-02-01,Corte social,Serviço,Rafael,Cartão de crédito,49.50,8.00
+2025-02-01,Óleo para barba,Produto,Rafael,Cartão de débito,39.90,18.00
+2025-02-01,Corte + Barba,Serviço,Rafael,Cartão de crédito,85.00,14.00
+2025-02-01,Corte + Barba,Serviço,Thiago,Cartão de débito,85.00,14.00
+2025-02-01,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-02-01,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-02-01,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-02-01,Corte + Barba,Serviço,Thiago,Cartão de crédito,93.50,14.00
+2025-02-01,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-02-01,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-02-01,Corte degradê,Serviço,Lucas,Pix,49.50,9.00
+2025-02-03,Corte + Barba,Serviço,Thiago,Cartão de débito,85.00,14.00
+2025-02-04,Shampoo masculino,Produto,Lucas,Pix,34.90,16.00
+2025-02-04,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-02-04,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-02-04,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-02-05,Corte degradê,Serviço,Lucas,Pix,49.50,9.00
+2025-02-05,Pigmentação,Serviço,Diego,Cartão de débito,70.00,22.00
+2025-02-06,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-02-06,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-02-06,Corte + Barba,Serviço,Diego,Pix,93.50,14.00
+2025-02-06,Pomada modeladora,Produto,Rafael,Dinheiro,49.90,24.00
+2025-02-07,Corte social,Serviço,Diego,Cartão de débito,49.50,8.00
+2025-02-07,Corte degradê,Serviço,Lucas,Pix,60.50,9.00
+2025-02-07,Pomada modeladora,Produto,Rafael,Cartão de débito,49.90,24.00
+2025-02-07,Corte social,Serviço,Thiago,Dinheiro,49.50,8.00
+2025-02-07,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-02-07,Corte + Barba,Serviço,Thiago,Cartão de crédito,85.00,14.00
+2025-02-07,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-02-08,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-02-08,Corte + Barba,Serviço,Thiago,Dinheiro,85.00,14.00
+2025-02-08,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-02-08,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-02-08,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-02-08,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-02-08,Corte + Barba,Serviço,Diego,Cartão de débito,93.50,14.00
+2025-02-08,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-02-08,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-02-11,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-02-11,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-02-11,Pomada modeladora,Produto,Thiago,Pix,44.91,24.00
+2025-02-11,Pigmentação,Serviço,Diego,Cartão de crédito,77.00,22.00
+2025-02-12,Corte degradê,Serviço,Thiago,Dinheiro,55.00,9.00
+2025-02-12,Barba,Serviço,Thiago,Cartão de débito,40.00,6.00
+2025-02-13,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-02-13,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-02-13,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-02-13,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-02-13,Pomada modeladora,Produto,Rafael,Pix,44.91,24.00
+2025-02-13,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-02-13,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-02-14,Pomada modeladora,Produto,Lucas,Pix,54.89,24.00
+2025-02-14,Pomada modeladora,Produto,Diego,Pix,54.89,24.00
+2025-02-14,Corte degradê,Serviço,Lucas,Dinheiro,55.00,9.00
+2025-02-14,Corte degradê,Serviço,Thiago,Cartão de débito,60.50,9.00
+2025-02-14,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-02-14,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-02-14,Pomada modeladora,Produto,Diego,Dinheiro,54.89,24.00
+2025-02-14,Barba,Serviço,Rafael,Pix,36.00,6.00
+2025-02-15,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-02-15,Corte degradê,Serviço,Rafael,Dinheiro,55.00,9.00
+2025-02-15,Corte degradê,Serviço,Diego,Cartão de débito,49.50,9.00
+2025-02-15,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-02-15,Shampoo masculino,Produto,Thiago,Dinheiro,31.41,16.00
+2025-02-15,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-02-15,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-02-15,Corte + Barba,Serviço,Rafael,Cartão de crédito,85.00,14.00
+2025-02-15,Corte + Barba,Serviço,Thiago,Pix,76.50,14.00
+2025-02-15,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-02-17,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-02-17,Barba,Serviço,Thiago,Pix,36.00,6.00
+2025-02-17,Corte + Barba,Serviço,Thiago,Cartão de crédito,76.50,14.00
+2025-02-18,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-02-19,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-02-19,Shampoo masculino,Produto,Thiago,Pix,34.90,16.00
+2025-02-19,Corte + Barba,Serviço,Thiago,Dinheiro,85.00,14.00
+2025-02-19,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-02-20,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-02-20,Pomada modeladora,Produto,Thiago,Cartão de crédito,49.90,24.00
+2025-02-20,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-02-20,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-02-20,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-02-21,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-02-21,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-02-21,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-02-21,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-02-21,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-02-22,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-02-22,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-02-22,Óleo para barba,Produto,Rafael,Cartão de débito,39.90,18.00
+2025-02-22,Corte degradê,Serviço,Lucas,Cartão de crédito,60.50,9.00
+2025-02-22,Corte degradê,Serviço,Lucas,Pix,49.50,9.00
+2025-02-22,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-02-22,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-02-22,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-02-22,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-02-25,Óleo para barba,Produto,Rafael,Pix,39.90,18.00
+2025-02-25,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-02-25,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-02-26,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-02-26,Corte social,Serviço,Diego,Dinheiro,49.50,8.00
+2025-02-26,Corte degradê,Serviço,Lucas,Pix,60.50,9.00
+2025-02-27,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-02-27,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-02-27,Corte social,Serviço,Diego,Cartão de crédito,40.50,8.00
+2025-02-27,Corte degradê,Serviço,Rafael,Cartão de débito,49.50,9.00
+2025-02-27,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-02-27,Corte social,Serviço,Thiago,Dinheiro,49.50,8.00
+2025-02-27,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-02-28,Sobrancelha,Serviço,Rafael,Cartão de débito,22.50,3.00
+2025-02-28,Barba,Serviço,Lucas,Pix,44.00,6.00
+2025-02-28,Corte degradê,Serviço,Thiago,Dinheiro,55.00,9.00
+2025-02-28,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-02-28,Pomada modeladora,Produto,Thiago,Pix,49.90,24.00
+2025-02-28,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-02-28,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-03-01,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-03-01,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-03-01,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-03-01,Corte degradê,Serviço,Rafael,Dinheiro,55.00,9.00
+2025-03-01,Pigmentação,Serviço,Rafael,Pix,77.00,22.00
+2025-03-01,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-03-01,Barba,Serviço,Thiago,Cartão de crédito,36.00,6.00
+2025-03-01,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-03-03,Barba,Serviço,Rafael,Cartão de crédito,36.00,6.00
+2025-03-03,Óleo para barba,Produto,Lucas,Cartão de crédito,39.90,18.00
+2025-03-03,Corte social,Serviço,Thiago,Cartão de débito,49.50,8.00
+2025-03-04,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-03-04,Sobrancelha,Serviço,Diego,Pix,22.50,3.00
+2025-03-04,Sobrancelha,Serviço,Lucas,Pix,25.00,3.00
+2025-03-05,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-03-05,Barba,Serviço,Rafael,Cartão de crédito,40.00,6.00
+2025-03-05,Corte + Barba,Serviço,Lucas,Pix,85.00,14.00
+2025-03-05,Pigmentação,Serviço,Diego,Cartão de débito,70.00,22.00
+2025-03-06,Pigmentação,Serviço,Thiago,Cartão de débito,70.00,22.00
+2025-03-06,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-03-06,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-03-06,Corte degradê,Serviço,Lucas,Dinheiro,55.00,9.00
+2025-03-06,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-03-07,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-03-07,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-03-07,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-03-07,Sobrancelha,Serviço,Diego,Cartão de crédito,22.50,3.00
+2025-03-07,Corte + Barba,Serviço,Lucas,Dinheiro,85.00,14.00
+2025-03-08,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-03-08,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-03-08,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-03-08,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-03-08,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-03-08,Corte degradê,Serviço,Thiago,Cartão de débito,49.50,9.00
+2025-03-08,Corte social,Serviço,Thiago,Dinheiro,45.00,8.00
+2025-03-11,Pigmentação,Serviço,Diego,Pix,70.00,22.00
+2025-03-11,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-03-11,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-03-12,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-03-12,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-03-12,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-03-13,Óleo para barba,Produto,Rafael,Dinheiro,43.89,18.00
+2025-03-13,Corte + Barba,Serviço,Lucas,Pix,85.00,14.00
+2025-03-13,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-03-13,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-03-13,Shampoo masculino,Produto,Rafael,Cartão de crédito,34.90,16.00
+2025-03-13,Corte + Barba,Serviço,Lucas,Cartão de débito,76.50,14.00
+2025-03-14,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-03-14,Barba,Serviço,Rafael,Cartão de débito,44.00,6.00
+2025-03-14,Corte + Barba,Serviço,Thiago,Dinheiro,85.00,14.00
+2025-03-14,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-03-14,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-03-14,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-03-14,Pomada modeladora,Produto,Diego,Dinheiro,49.90,24.00
+2025-03-15,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-03-15,Sobrancelha,Serviço,Diego,Pix,22.50,3.00
+2025-03-15,Corte + Barba,Serviço,Lucas,Cartão de débito,85.00,14.00
+2025-03-15,Shampoo masculino,Produto,Diego,Cartão de débito,38.39,16.00
+2025-03-15,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-03-15,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-03-15,Óleo para barba,Produto,Thiago,Cartão de crédito,35.91,18.00
+2025-03-15,Barba,Serviço,Diego,Cartão de crédito,44.00,6.00
+2025-03-18,Pomada modeladora,Produto,Thiago,Pix,49.90,24.00
+2025-03-18,Corte social,Serviço,Rafael,Cartão de crédito,40.50,8.00
+2025-03-18,Corte social,Serviço,Rafael,Cartão de crédito,49.50,8.00
+2025-03-18,Corte + Barba,Serviço,Diego,Cartão de débito,93.50,14.00
+2025-03-19,Pomada modeladora,Produto,Lucas,Cartão de crédito,44.91,24.00
+2025-03-19,Óleo para barba,Produto,Rafael,Pix,39.90,18.00
+2025-03-19,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-03-20,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-03-20,Shampoo masculino,Produto,Rafael,Pix,34.90,16.00
+2025-03-20,Barba,Serviço,Rafael,Pix,36.00,6.00
+2025-03-20,Balm pós-barba,Produto,Rafael,Cartão de débito,49.39,20.00
+2025-03-20,Barba,Serviço,Rafael,Cartão de débito,44.00,6.00
+2025-03-21,Corte + Barba,Serviço,Rafael,Cartão de débito,93.50,14.00
+2025-03-21,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-03-21,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-03-21,Pigmentação,Serviço,Diego,Pix,77.00,22.00
+2025-03-21,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-03-21,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-03-21,Barba,Serviço,Rafael,Cartão de débito,44.00,6.00
+2025-03-22,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-03-22,Corte degradê,Serviço,Diego,Dinheiro,49.50,9.00
+2025-03-22,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-03-22,Corte social,Serviço,Thiago,Cartão de crédito,49.50,8.00
+2025-03-22,Corte degradê,Serviço,Diego,Cartão de crédito,60.50,9.00
+2025-03-22,Barba,Serviço,Thiago,Pix,36.00,6.00
+2025-03-22,Barba,Serviço,Thiago,Pix,44.00,6.00
+2025-03-22,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-03-22,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-03-22,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-03-22,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-03-24,Pigmentação,Serviço,Rafael,Dinheiro,77.00,22.00
+2025-03-24,Barba,Serviço,Diego,Cartão de débito,36.00,6.00
+2025-03-25,Sobrancelha,Serviço,Lucas,Cartão de crédito,22.50,3.00
+2025-03-25,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-03-25,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-03-25,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-03-26,Shampoo masculino,Produto,Thiago,Cartão de crédito,38.39,16.00
+2025-03-26,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-03-26,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-03-26,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-03-26,Shampoo masculino,Produto,Thiago,Pix,31.41,16.00
+2025-03-26,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-03-27,Corte + Barba,Serviço,Diego,Cartão de débito,93.50,14.00
+2025-03-27,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-03-27,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-03-27,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-03-27,Corte degradê,Serviço,Diego,Cartão de crédito,60.50,9.00
+2025-03-28,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-03-28,Óleo para barba,Produto,Thiago,Pix,39.90,18.00
+2025-03-28,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-03-28,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-03-28,Pigmentação,Serviço,Diego,Cartão de débito,63.00,22.00
+2025-03-29,Corte social,Serviço,Lucas,Cartão de crédito,40.50,8.00
+2025-03-29,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-03-29,Shampoo masculino,Produto,Thiago,Cartão de crédito,34.90,16.00
+2025-03-29,Sobrancelha,Serviço,Rafael,Cartão de débito,25.00,3.00
+2025-03-29,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-03-29,Sobrancelha,Serviço,Rafael,Cartão de débito,25.00,3.00
+2025-03-29,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-03-29,Corte + Barba,Serviço,Thiago,Cartão de débito,85.00,14.00
+2025-03-29,Pigmentação,Serviço,Rafael,Pix,70.00,22.00
+2025-03-29,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-03-31,Óleo para barba,Produto,Diego,Cartão de crédito,39.90,18.00
+2025-04-01,Corte degradê,Serviço,Thiago,Dinheiro,60.50,9.00
+2025-04-01,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-04-01,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-04-01,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-04-01,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-04-02,Barba,Serviço,Diego,Cartão de crédito,44.00,6.00
+2025-04-02,Óleo para barba,Produto,Diego,Cartão de débito,35.91,18.00
+2025-04-03,Corte degradê,Serviço,Diego,Dinheiro,55.00,9.00
+2025-04-03,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-04-03,Barba,Serviço,Rafael,Pix,36.00,6.00
+2025-04-03,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-04-04,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-04-04,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-04-04,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-04-04,Shampoo masculino,Produto,Lucas,Pix,38.39,16.00
+2025-04-04,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-04-04,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-04-04,Corte social,Serviço,Diego,Cartão de débito,49.50,8.00
+2025-04-05,Corte + Barba,Serviço,Rafael,Cartão de crédito,93.50,14.00
+2025-04-05,Barba,Serviço,Diego,Pix,36.00,6.00
+2025-04-05,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-04-05,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-04-05,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-04-05,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-04-05,Corte social,Serviço,Thiago,Pix,49.50,8.00
+2025-04-05,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-04-07,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-04-07,Shampoo masculino,Produto,Lucas,Pix,34.90,16.00
+2025-04-07,Corte + Barba,Serviço,Lucas,Cartão de crédito,93.50,14.00
+2025-04-08,Corte + Barba,Serviço,Diego,Dinheiro,93.50,14.00
+2025-04-08,Pigmentação,Serviço,Rafael,Pix,77.00,22.00
+2025-04-08,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-04-09,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-04-09,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-04-09,Óleo para barba,Produto,Thiago,Cartão de débito,39.90,18.00
+2025-04-09,Óleo para barba,Produto,Rafael,Cartão de crédito,39.90,18.00
+2025-04-09,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-04-09,Óleo para barba,Produto,Thiago,Pix,39.90,18.00
+2025-04-10,Pomada modeladora,Produto,Thiago,Pix,49.90,24.00
+2025-04-10,Corte + Barba,Serviço,Thiago,Dinheiro,85.00,14.00
+2025-04-10,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-04-10,Corte + Barba,Serviço,Diego,Cartão de débito,93.50,14.00
+2025-04-10,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-04-11,Corte degradê,Serviço,Lucas,Cartão de crédito,49.50,9.00
+2025-04-11,Barba,Serviço,Diego,Cartão de débito,44.00,6.00
+2025-04-11,Corte degradê,Serviço,Thiago,Pix,49.50,9.00
+2025-04-11,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-04-11,Óleo para barba,Produto,Diego,Dinheiro,43.89,18.00
+2025-04-11,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-04-11,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-04-11,Pigmentação,Serviço,Rafael,Cartão de crédito,70.00,22.00
+2025-04-11,Corte social,Serviço,Thiago,Pix,49.50,8.00
+2025-04-12,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-04-12,Corte + Barba,Serviço,Lucas,Cartão de crédito,85.00,14.00
+2025-04-12,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-04-12,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-04-12,Pomada modeladora,Produto,Lucas,Cartão de crédito,49.90,24.00
+2025-04-12,Balm pós-barba,Produto,Diego,Pix,49.39,20.00
+2025-04-12,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-04-14,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-04-14,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-04-15,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-04-15,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-04-15,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-04-15,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-04-16,Corte degradê,Serviço,Thiago,Dinheiro,49.50,9.00
+2025-04-16,Barba,Serviço,Rafael,Dinheiro,40.00,6.00
+2025-04-16,Óleo para barba,Produto,Thiago,Pix,35.91,18.00
+2025-04-16,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-04-16,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-04-17,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-04-17,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-04-17,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-04-17,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-04-17,Barba,Serviço,Rafael,Cartão de débito,44.00,6.00
+2025-04-18,Corte social,Serviço,Rafael,Dinheiro,49.50,8.00
+2025-04-18,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-04-18,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-04-18,Shampoo masculino,Produto,Thiago,Cartão de débito,34.90,16.00
+2025-04-18,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-04-18,Corte + Barba,Serviço,Thiago,Cartão de crédito,85.00,14.00
+2025-04-18,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-04-18,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-04-19,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-04-19,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-04-19,Sobrancelha,Serviço,Rafael,Pix,22.50,3.00
+2025-04-19,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-04-19,Pomada modeladora,Produto,Thiago,Pix,54.89,24.00
+2025-04-19,Shampoo masculino,Produto,Diego,Cartão de débito,34.90,16.00
+2025-04-19,Sobrancelha,Serviço,Rafael,Pix,27.50,3.00
+2025-04-19,Corte degradê,Serviço,Diego,Dinheiro,55.00,9.00
+2025-04-19,Pomada modeladora,Produto,Rafael,Cartão de crédito,44.91,24.00
+2025-04-19,Barba,Serviço,Thiago,Cartão de crédito,40.00,6.00
+2025-04-19,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-04-21,Barba,Serviço,Diego,Dinheiro,44.00,6.00
+2025-04-22,Sobrancelha,Serviço,Rafael,Dinheiro,22.50,3.00
+2025-04-23,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-04-23,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-04-23,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-04-23,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-04-23,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-04-23,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-04-24,Shampoo masculino,Produto,Thiago,Cartão de crédito,34.90,16.00
+2025-04-24,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-04-24,Corte social,Serviço,Rafael,Dinheiro,40.50,8.00
+2025-04-24,Sobrancelha,Serviço,Rafael,Cartão de débito,25.00,3.00
+2025-04-24,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-04-25,Corte + Barba,Serviço,Lucas,Cartão de crédito,85.00,14.00
+2025-04-25,Pomada modeladora,Produto,Rafael,Dinheiro,49.90,24.00
+2025-04-25,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-04-25,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-04-25,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-04-25,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-04-26,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-04-26,Barba,Serviço,Diego,Cartão de crédito,36.00,6.00
+2025-04-26,Barba,Serviço,Thiago,Pix,44.00,6.00
+2025-04-26,Shampoo masculino,Produto,Diego,Dinheiro,34.90,16.00
+2025-04-26,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-04-26,Barba,Serviço,Rafael,Pix,44.00,6.00
+2025-04-26,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-04-26,Pomada modeladora,Produto,Diego,Cartão de crédito,49.90,24.00
+2025-04-26,Corte social,Serviço,Thiago,Pix,49.50,8.00
+2025-04-28,Barba,Serviço,Diego,Cartão de débito,44.00,6.00
+2025-04-28,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-04-29,Barba,Serviço,Diego,Pix,36.00,6.00
+2025-04-29,Barba,Serviço,Diego,Cartão de débito,44.00,6.00
+2025-04-29,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-04-29,Corte + Barba,Serviço,Rafael,Cartão de crédito,85.00,14.00
+2025-04-30,Barba,Serviço,Rafael,Pix,36.00,6.00
+2025-04-30,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-05-01,Óleo para barba,Produto,Thiago,Cartão de crédito,35.91,18.00
+2025-05-01,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-05-01,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-05-01,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-05-01,Corte social,Serviço,Rafael,Dinheiro,49.50,8.00
+2025-05-01,Balm pós-barba,Produto,Thiago,Cartão de crédito,44.90,20.00
+2025-05-01,Corte degradê,Serviço,Diego,Dinheiro,55.00,9.00
+2025-05-02,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-05-02,Shampoo masculino,Produto,Lucas,Cartão de débito,34.90,16.00
+2025-05-02,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-05-02,Óleo para barba,Produto,Thiago,Pix,39.90,18.00
+2025-05-02,Sobrancelha,Serviço,Lucas,Cartão de crédito,25.00,3.00
+2025-05-02,Corte social,Serviço,Thiago,Pix,49.50,8.00
+2025-05-02,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-05-03,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-05-03,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-05-03,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-05-03,Shampoo masculino,Produto,Rafael,Pix,34.90,16.00
+2025-05-03,Corte + Barba,Serviço,Rafael,Cartão de débito,93.50,14.00
+2025-05-03,Sobrancelha,Serviço,Lucas,Pix,22.50,3.00
+2025-05-03,Pomada modeladora,Produto,Lucas,Pix,49.90,24.00
+2025-05-05,Pigmentação,Serviço,Lucas,Dinheiro,70.00,22.00
+2025-05-05,Óleo para barba,Produto,Rafael,Cartão de crédito,35.91,18.00
+2025-05-05,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-05-06,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-05-06,Corte social,Serviço,Diego,Cartão de débito,40.50,8.00
+2025-05-06,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-05-06,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-05-06,Pomada modeladora,Produto,Diego,Pix,49.90,24.00
+2025-05-07,Corte social,Serviço,Diego,Dinheiro,45.00,8.00
+2025-05-07,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-05-08,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-05-08,Corte + Barba,Serviço,Thiago,Cartão de crédito,76.50,14.00
+2025-05-08,Corte social,Serviço,Lucas,Cartão de débito,49.50,8.00
+2025-05-08,Corte + Barba,Serviço,Thiago,Dinheiro,76.50,14.00
+2025-05-08,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-05-09,Corte degradê,Serviço,Diego,Cartão de débito,60.50,9.00
+2025-05-09,Pomada modeladora,Produto,Thiago,Cartão de débito,54.89,24.00
+2025-05-09,Corte + Barba,Serviço,Lucas,Pix,93.50,14.00
+2025-05-09,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-05-09,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-05-09,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-05-10,Corte + Barba,Serviço,Diego,Cartão de débito,93.50,14.00
+2025-05-10,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-05-10,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-05-10,Corte degradê,Serviço,Diego,Cartão de débito,49.50,9.00
+2025-05-10,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-05-10,Corte + Barba,Serviço,Lucas,Dinheiro,93.50,14.00
+2025-05-10,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-05-12,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-05-13,Sobrancelha,Serviço,Diego,Cartão de crédito,25.00,3.00
+2025-05-13,Corte + Barba,Serviço,Rafael,Cartão de débito,93.50,14.00
+2025-05-13,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-05-13,Shampoo masculino,Produto,Thiago,Dinheiro,31.41,16.00
+2025-05-14,Corte + Barba,Serviço,Diego,Pix,93.50,14.00
+2025-05-14,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-05-14,Óleo para barba,Produto,Rafael,Cartão de crédito,35.91,18.00
+2025-05-14,Barba,Serviço,Rafael,Pix,36.00,6.00
+2025-05-14,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-05-15,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-05-15,Corte social,Serviço,Rafael,Dinheiro,40.50,8.00
+2025-05-15,Corte social,Serviço,Rafael,Cartão de crédito,49.50,8.00
+2025-05-16,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-05-16,Corte degradê,Serviço,Rafael,Dinheiro,55.00,9.00
+2025-05-16,Pomada modeladora,Produto,Thiago,Pix,49.90,24.00
+2025-05-16,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-05-16,Pigmentação,Serviço,Thiago,Pix,70.00,22.00
+2025-05-16,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-05-16,Sobrancelha,Serviço,Lucas,Pix,25.00,3.00
+2025-05-17,Pomada modeladora,Produto,Diego,Pix,54.89,24.00
+2025-05-17,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-05-17,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-05-17,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-05-17,Barba,Serviço,Lucas,Pix,36.00,6.00
+2025-05-17,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-05-17,Pomada modeladora,Produto,Lucas,Pix,49.90,24.00
+2025-05-17,Óleo para barba,Produto,Thiago,Cartão de débito,35.91,18.00
+2025-05-17,Pomada modeladora,Produto,Thiago,Pix,54.89,24.00
+2025-05-17,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-05-19,Barba,Serviço,Rafael,Cartão de crédito,40.00,6.00
+2025-05-19,Corte degradê,Serviço,Thiago,Cartão de débito,49.50,9.00
+2025-05-19,Corte + Barba,Serviço,Lucas,Pix,85.00,14.00
+2025-05-19,Corte degradê,Serviço,Lucas,Cartão de débito,60.50,9.00
+2025-05-20,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-05-21,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-05-21,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-05-21,Shampoo masculino,Produto,Diego,Cartão de débito,34.90,16.00
+2025-05-22,Corte social,Serviço,Diego,Dinheiro,49.50,8.00
+2025-05-22,Barba,Serviço,Diego,Cartão de débito,36.00,6.00
+2025-05-22,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-05-22,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-05-22,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-05-23,Pomada modeladora,Produto,Rafael,Cartão de crédito,49.90,24.00
+2025-05-23,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-05-23,Shampoo masculino,Produto,Diego,Cartão de crédito,31.41,16.00
+2025-05-23,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-05-23,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-05-23,Corte degradê,Serviço,Rafael,Dinheiro,55.00,9.00
+2025-05-23,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-05-23,Corte + Barba,Serviço,Thiago,Cartão de débito,76.50,14.00
+2025-05-23,Corte + Barba,Serviço,Diego,Pix,76.50,14.00
+2025-05-24,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-05-24,Sobrancelha,Serviço,Diego,Cartão de débito,25.00,3.00
+2025-05-24,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-05-24,Pomada modeladora,Produto,Diego,Pix,54.89,24.00
+2025-05-24,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-05-24,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-05-24,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-05-24,Barba,Serviço,Lucas,Pix,44.00,6.00
+2025-05-24,Pomada modeladora,Produto,Diego,Cartão de débito,49.90,24.00
+2025-05-24,Pigmentação,Serviço,Diego,Dinheiro,63.00,22.00
+2025-05-27,Corte degradê,Serviço,Diego,Cartão de débito,49.50,9.00
+2025-05-28,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-05-28,Balm pós-barba,Produto,Rafael,Cartão de crédito,44.90,20.00
+2025-05-28,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-05-28,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-05-28,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-05-28,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-05-29,Óleo para barba,Produto,Diego,Pix,39.90,18.00
+2025-05-29,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-05-29,Barba,Serviço,Rafael,Pix,36.00,6.00
+2025-05-30,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-05-30,Corte degradê,Serviço,Thiago,Cartão de crédito,49.50,9.00
+2025-05-30,Balm pós-barba,Produto,Diego,Pix,44.90,20.00
+2025-05-30,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-05-30,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-05-31,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-05-31,Barba,Serviço,Thiago,Cartão de crédito,44.00,6.00
+2025-05-31,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-05-31,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-05-31,Sobrancelha,Serviço,Rafael,Pix,27.50,3.00
+2025-05-31,Óleo para barba,Produto,Diego,Pix,39.90,18.00
+2025-05-31,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-05-31,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-05-31,Corte degradê,Serviço,Diego,Dinheiro,55.00,9.00
+2025-05-31,Corte social,Serviço,Rafael,Cartão de débito,49.50,8.00
+2025-06-03,Óleo para barba,Produto,Diego,Pix,39.90,18.00
+2025-06-03,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-06-03,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-06-03,Pigmentação,Serviço,Diego,Cartão de crédito,63.00,22.00
+2025-06-04,Corte degradê,Serviço,Lucas,Cartão de débito,60.50,9.00
+2025-06-04,Corte degradê,Serviço,Thiago,Pix,49.50,9.00
+2025-06-04,Pomada modeladora,Produto,Diego,Dinheiro,54.89,24.00
+2025-06-04,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-06-04,Barba,Serviço,Diego,Cartão de crédito,36.00,6.00
+2025-06-04,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-06-05,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-06-05,Barba,Serviço,Rafael,Pix,44.00,6.00
+2025-06-05,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-06-06,Corte degradê,Serviço,Diego,Dinheiro,55.00,9.00
+2025-06-06,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-06-06,Corte + Barba,Serviço,Diego,Cartão de crédito,93.50,14.00
+2025-06-06,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-06-06,Pigmentação,Serviço,Rafael,Pix,63.00,22.00
+2025-06-07,Corte + Barba,Serviço,Lucas,Cartão de débito,85.00,14.00
+2025-06-07,Barba,Serviço,Rafael,Cartão de crédito,44.00,6.00
+2025-06-07,Shampoo masculino,Produto,Thiago,Cartão de crédito,34.90,16.00
+2025-06-07,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-06-07,Pomada modeladora,Produto,Diego,Pix,49.90,24.00
+2025-06-07,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-06-07,Pigmentação,Serviço,Rafael,Cartão de débito,77.00,22.00
+2025-06-09,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-06-10,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-06-10,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-06-10,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-06-10,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-06-11,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-06-11,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-06-11,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-06-12,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-06-12,Óleo para barba,Produto,Rafael,Cartão de débito,39.90,18.00
+2025-06-12,Shampoo masculino,Produto,Thiago,Pix,38.39,16.00
+2025-06-12,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-06-13,Pigmentação,Serviço,Rafael,Pix,70.00,22.00
+2025-06-13,Barba,Serviço,Thiago,Cartão de crédito,40.00,6.00
+2025-06-13,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-06-13,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-06-13,Sobrancelha,Serviço,Thiago,Pix,22.50,3.00
+2025-06-14,Balm pós-barba,Produto,Thiago,Cartão de crédito,40.41,20.00
+2025-06-14,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-06-14,Pigmentação,Serviço,Lucas,Pix,70.00,22.00
+2025-06-14,Pigmentação,Serviço,Thiago,Cartão de crédito,70.00,22.00
+2025-06-14,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-06-14,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-06-14,Barba,Serviço,Rafael,Cartão de crédito,44.00,6.00
+2025-06-14,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-06-16,Balm pós-barba,Produto,Rafael,Cartão de débito,40.41,20.00
+2025-06-16,Corte degradê,Serviço,Lucas,Cartão de débito,49.50,9.00
+2025-06-16,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-06-16,Sobrancelha,Serviço,Diego,Cartão de crédito,25.00,3.00
+2025-06-17,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-06-17,Pomada modeladora,Produto,Diego,Cartão de débito,44.91,24.00
+2025-06-17,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-06-18,Corte social,Serviço,Thiago,Cartão de crédito,40.50,8.00
+2025-06-18,Corte + Barba,Serviço,Lucas,Cartão de débito,85.00,14.00
+2025-06-18,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-06-18,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-06-18,Barba,Serviço,Thiago,Cartão de débito,40.00,6.00
+2025-06-18,Corte + Barba,Serviço,Rafael,Cartão de débito,76.50,14.00
+2025-06-19,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-06-19,Shampoo masculino,Produto,Lucas,Dinheiro,34.90,16.00
+2025-06-19,Pomada modeladora,Produto,Rafael,Dinheiro,49.90,24.00
+2025-06-19,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-06-19,Pomada modeladora,Produto,Rafael,Cartão de crédito,49.90,24.00
+2025-06-19,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-06-20,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-06-20,Barba,Serviço,Rafael,Cartão de crédito,40.00,6.00
+2025-06-20,Pigmentação,Serviço,Thiago,Cartão de crédito,70.00,22.00
+2025-06-20,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-06-20,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-06-21,Barba,Serviço,Rafael,Cartão de crédito,40.00,6.00
+2025-06-21,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-06-21,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-06-21,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-06-21,Corte + Barba,Serviço,Thiago,Pix,93.50,14.00
+2025-06-21,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-06-21,Corte social,Serviço,Thiago,Cartão de crédito,49.50,8.00
+2025-06-21,Corte + Barba,Serviço,Lucas,Cartão de crédito,76.50,14.00
+2025-06-23,Corte social,Serviço,Diego,Cartão de débito,49.50,8.00
+2025-06-23,Corte degradê,Serviço,Thiago,Cartão de débito,49.50,9.00
+2025-06-24,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-06-24,Corte social,Serviço,Lucas,Dinheiro,40.50,8.00
+2025-06-25,Corte degradê,Serviço,Diego,Cartão de crédito,60.50,9.00
+2025-06-25,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-06-25,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-06-26,Óleo para barba,Produto,Diego,Cartão de crédito,39.90,18.00
+2025-06-26,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-06-26,Barba,Serviço,Thiago,Pix,44.00,6.00
+2025-06-27,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-06-27,Corte degradê,Serviço,Thiago,Cartão de débito,60.50,9.00
+2025-06-27,Corte + Barba,Serviço,Rafael,Pix,76.50,14.00
+2025-06-27,Óleo para barba,Produto,Rafael,Pix,39.90,18.00
+2025-06-27,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-06-27,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-06-27,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-06-28,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-06-28,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-06-28,Pomada modeladora,Produto,Thiago,Pix,49.90,24.00
+2025-06-28,Corte social,Serviço,Thiago,Cartão de crédito,49.50,8.00
+2025-06-28,Barba,Serviço,Diego,Cartão de crédito,36.00,6.00
+2025-06-28,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-06-28,Corte + Barba,Serviço,Rafael,Cartão de crédito,76.50,14.00
+2025-06-28,Corte social,Serviço,Rafael,Cartão de crédito,40.50,8.00
+2025-06-28,Corte degradê,Serviço,Rafael,Dinheiro,55.00,9.00
+2025-06-28,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-06-28,Pomada modeladora,Produto,Rafael,Pix,49.90,24.00
+2025-06-30,Corte social,Serviço,Rafael,Cartão de débito,40.50,8.00
+2025-06-30,Shampoo masculino,Produto,Rafael,Cartão de crédito,34.90,16.00
+2025-07-01,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-07-01,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-07-01,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-07-02,Balm pós-barba,Produto,Thiago,Cartão de crédito,44.90,20.00
+2025-07-02,Pigmentação,Serviço,Rafael,Pix,70.00,22.00
+2025-07-02,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-07-02,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-07-02,Sobrancelha,Serviço,Rafael,Cartão de crédito,25.00,3.00
+2025-07-03,Corte degradê,Serviço,Lucas,Pix,49.50,9.00
+2025-07-03,Corte degradê,Serviço,Lucas,Cartão de débito,49.50,9.00
+2025-07-03,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-07-03,Barba,Serviço,Rafael,Cartão de débito,44.00,6.00
+2025-07-04,Barba,Serviço,Diego,Dinheiro,36.00,6.00
+2025-07-04,Corte social,Serviço,Lucas,Dinheiro,45.00,8.00
+2025-07-04,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-07-04,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-07-04,Corte social,Serviço,Rafael,Cartão de crédito,40.50,8.00
+2025-07-05,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-07-05,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-07-05,Pigmentação,Serviço,Lucas,Cartão de crédito,70.00,22.00
+2025-07-05,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-07-05,Shampoo masculino,Produto,Diego,Cartão de crédito,34.90,16.00
+2025-07-05,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-07-05,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-07-05,Pigmentação,Serviço,Rafael,Pix,70.00,22.00
+2025-07-05,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-07-05,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-07-08,Balm pós-barba,Produto,Lucas,Pix,44.90,20.00
+2025-07-09,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-07-09,Corte social,Serviço,Diego,Cartão de débito,49.50,8.00
+2025-07-09,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-07-10,Pomada modeladora,Produto,Rafael,Cartão de débito,49.90,24.00
+2025-07-10,Corte social,Serviço,Thiago,Cartão de crédito,49.50,8.00
+2025-07-10,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-07-10,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-07-11,Corte social,Serviço,Thiago,Dinheiro,49.50,8.00
+2025-07-11,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-07-11,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-07-11,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-07-11,Pigmentação,Serviço,Rafael,Dinheiro,70.00,22.00
+2025-07-11,Barba,Serviço,Lucas,Dinheiro,44.00,6.00
+2025-07-11,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-07-11,Pomada modeladora,Produto,Thiago,Dinheiro,44.91,24.00
+2025-07-11,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-07-12,Corte social,Serviço,Rafael,Cartão de débito,49.50,8.00
+2025-07-12,Corte degradê,Serviço,Rafael,Cartão de débito,60.50,9.00
+2025-07-12,Óleo para barba,Produto,Rafael,Dinheiro,43.89,18.00
+2025-07-12,Sobrancelha,Serviço,Diego,Pix,25.00,3.00
+2025-07-12,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-07-12,Barba,Serviço,Diego,Cartão de crédito,36.00,6.00
+2025-07-12,Pigmentação,Serviço,Thiago,Dinheiro,70.00,22.00
+2025-07-12,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-07-14,Corte + Barba,Serviço,Lucas,Dinheiro,93.50,14.00
+2025-07-15,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-07-15,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-07-15,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-07-16,Corte + Barba,Serviço,Thiago,Pix,93.50,14.00
+2025-07-16,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-07-16,Corte degradê,Serviço,Thiago,Dinheiro,55.00,9.00
+2025-07-16,Óleo para barba,Produto,Lucas,Cartão de débito,39.90,18.00
+2025-07-16,Barba,Serviço,Thiago,Dinheiro,40.00,6.00
+2025-07-16,Shampoo masculino,Produto,Thiago,Pix,34.90,16.00
+2025-07-17,Corte social,Serviço,Rafael,Dinheiro,40.50,8.00
+2025-07-17,Corte social,Serviço,Lucas,Cartão de crédito,40.50,8.00
+2025-07-17,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-07-17,Corte social,Serviço,Diego,Cartão de débito,40.50,8.00
+2025-07-17,Corte + Barba,Serviço,Diego,Cartão de débito,76.50,14.00
+2025-07-17,Shampoo masculino,Produto,Diego,Pix,34.90,16.00
+2025-07-18,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-07-18,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-07-18,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-07-18,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-07-18,Corte + Barba,Serviço,Lucas,Dinheiro,93.50,14.00
+2025-07-18,Corte degradê,Serviço,Lucas,Cartão de débito,60.50,9.00
+2025-07-18,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-07-18,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-07-18,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-07-19,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-07-19,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-07-19,Sobrancelha,Serviço,Diego,Pix,27.50,3.00
+2025-07-19,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-07-19,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-07-19,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-07-19,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-07-19,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-07-21,Corte + Barba,Serviço,Rafael,Pix,76.50,14.00
+2025-07-22,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-07-22,Corte degradê,Serviço,Diego,Cartão de crédito,60.50,9.00
+2025-07-22,Sobrancelha,Serviço,Diego,Pix,25.00,3.00
+2025-07-22,Corte degradê,Serviço,Lucas,Cartão de débito,55.00,9.00
+2025-07-22,Barba,Serviço,Thiago,Cartão de crédito,44.00,6.00
+2025-07-23,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-07-23,Shampoo masculino,Produto,Rafael,Pix,34.90,16.00
+2025-07-23,Balm pós-barba,Produto,Rafael,Cartão de débito,44.90,20.00
+2025-07-23,Corte social,Serviço,Rafael,Dinheiro,49.50,8.00
+2025-07-23,Pomada modeladora,Produto,Rafael,Cartão de crédito,44.91,24.00
+2025-07-23,Barba,Serviço,Diego,Dinheiro,40.00,6.00
+2025-07-24,Pigmentação,Serviço,Diego,Cartão de débito,77.00,22.00
+2025-07-24,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-07-24,Corte + Barba,Serviço,Lucas,Cartão de crédito,76.50,14.00
+2025-07-25,Pigmentação,Serviço,Lucas,Cartão de débito,77.00,22.00
+2025-07-25,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-07-25,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-07-25,Corte + Barba,Serviço,Diego,Cartão de débito,76.50,14.00
+2025-07-25,Corte + Barba,Serviço,Thiago,Dinheiro,76.50,14.00
+2025-07-26,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-07-26,Sobrancelha,Serviço,Lucas,Pix,22.50,3.00
+2025-07-26,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-07-26,Corte + Barba,Serviço,Thiago,Pix,93.50,14.00
+2025-07-26,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-07-26,Sobrancelha,Serviço,Diego,Pix,22.50,3.00
+2025-07-26,Corte degradê,Serviço,Diego,Cartão de débito,60.50,9.00
+2025-07-26,Barba,Serviço,Rafael,Pix,44.00,6.00
+2025-07-26,Sobrancelha,Serviço,Rafael,Cartão de crédito,22.50,3.00
+2025-07-28,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-07-28,Corte degradê,Serviço,Thiago,Pix,49.50,9.00
+2025-07-29,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-07-29,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-07-29,Corte + Barba,Serviço,Rafael,Pix,76.50,14.00
+2025-07-29,Corte social,Serviço,Thiago,Pix,49.50,8.00
+2025-07-30,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-07-30,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-07-30,Corte social,Serviço,Rafael,Cartão de crédito,40.50,8.00
+2025-07-31,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-07-31,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-07-31,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-07-31,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-07-31,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-08-01,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-08-01,Pomada modeladora,Produto,Rafael,Cartão de crédito,49.90,24.00
+2025-08-01,Corte social,Serviço,Thiago,Cartão de débito,40.50,8.00
+2025-08-01,Barba,Serviço,Thiago,Cartão de débito,40.00,6.00
+2025-08-01,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-08-01,Corte degradê,Serviço,Diego,Dinheiro,49.50,9.00
+2025-08-01,Pigmentação,Serviço,Thiago,Pix,70.00,22.00
+2025-08-02,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-08-02,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-08-02,Corte social,Serviço,Diego,Cartão de débito,40.50,8.00
+2025-08-02,Corte + Barba,Serviço,Thiago,Pix,93.50,14.00
+2025-08-02,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-08-02,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-08-02,Corte degradê,Serviço,Rafael,Cartão de débito,60.50,9.00
+2025-08-02,Corte degradê,Serviço,Diego,Cartão de crédito,60.50,9.00
+2025-08-02,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-08-02,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-08-02,Corte social,Serviço,Diego,Dinheiro,45.00,8.00
+2025-08-04,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-08-04,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-08-04,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-08-05,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-08-05,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-08-06,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-08-06,Corte + Barba,Serviço,Rafael,Cartão de crédito,93.50,14.00
+2025-08-07,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-08-07,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-08-07,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-08-07,Barba,Serviço,Lucas,Dinheiro,40.00,6.00
+2025-08-08,Balm pós-barba,Produto,Diego,Pix,44.90,20.00
+2025-08-08,Óleo para barba,Produto,Rafael,Pix,39.90,18.00
+2025-08-08,Balm pós-barba,Produto,Thiago,Cartão de crédito,44.90,20.00
+2025-08-08,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-08-08,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-08-08,Barba,Serviço,Thiago,Cartão de crédito,36.00,6.00
+2025-08-08,Corte social,Serviço,Diego,Pix,40.50,8.00
+2025-08-09,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-08-09,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-08-09,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-08-09,Pomada modeladora,Produto,Thiago,Pix,54.89,24.00
+2025-08-09,Corte social,Serviço,Diego,Cartão de crédito,40.50,8.00
+2025-08-09,Corte + Barba,Serviço,Lucas,Pix,93.50,14.00
+2025-08-09,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-08-09,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-08-09,Corte + Barba,Serviço,Lucas,Cartão de crédito,76.50,14.00
+2025-08-09,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-08-09,Corte + Barba,Serviço,Thiago,Cartão de crédito,85.00,14.00
+2025-08-11,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-08-11,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-08-12,Corte + Barba,Serviço,Lucas,Cartão de débito,76.50,14.00
+2025-08-12,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-08-12,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-08-12,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-08-13,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-08-13,Sobrancelha,Serviço,Thiago,Cartão de débito,25.00,3.00
+2025-08-13,Corte social,Serviço,Lucas,Cartão de débito,40.50,8.00
+2025-08-13,Corte social,Serviço,Diego,Cartão de crédito,49.50,8.00
+2025-08-13,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-08-14,Sobrancelha,Serviço,Diego,Cartão de crédito,25.00,3.00
+2025-08-14,Pomada modeladora,Produto,Rafael,Pix,49.90,24.00
+2025-08-14,Corte degradê,Serviço,Thiago,Cartão de crédito,60.50,9.00
+2025-08-15,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-08-15,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-08-15,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-08-15,Pomada modeladora,Produto,Rafael,Cartão de crédito,54.89,24.00
+2025-08-15,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-08-15,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-08-15,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-08-15,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-08-15,Barba,Serviço,Lucas,Pix,36.00,6.00
+2025-08-16,Shampoo masculino,Produto,Rafael,Pix,31.41,16.00
+2025-08-16,Barba,Serviço,Lucas,Cartão de débito,36.00,6.00
+2025-08-16,Shampoo masculino,Produto,Lucas,Cartão de crédito,34.90,16.00
+2025-08-16,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-08-16,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-08-16,Corte + Barba,Serviço,Diego,Cartão de crédito,93.50,14.00
+2025-08-16,Corte + Barba,Serviço,Rafael,Cartão de crédito,76.50,14.00
+2025-08-19,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-08-19,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-08-19,Corte + Barba,Serviço,Rafael,Cartão de crédito,85.00,14.00
+2025-08-20,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-08-20,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-08-20,Óleo para barba,Produto,Rafael,Cartão de débito,43.89,18.00
+2025-08-21,Barba,Serviço,Rafael,Cartão de crédito,44.00,6.00
+2025-08-21,Barba,Serviço,Diego,Pix,36.00,6.00
+2025-08-21,Barba,Serviço,Thiago,Dinheiro,44.00,6.00
+2025-08-21,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-08-21,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-08-21,Pomada modeladora,Produto,Lucas,Dinheiro,49.90,24.00
+2025-08-22,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-08-22,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-08-22,Barba,Serviço,Lucas,Cartão de débito,44.00,6.00
+2025-08-22,Óleo para barba,Produto,Rafael,Cartão de crédito,39.90,18.00
+2025-08-22,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-08-22,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-08-23,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-08-23,Óleo para barba,Produto,Thiago,Cartão de débito,39.90,18.00
+2025-08-23,Barba,Serviço,Thiago,Cartão de crédito,40.00,6.00
+2025-08-23,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-08-23,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-08-23,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-08-23,Corte + Barba,Serviço,Diego,Cartão de crédito,76.50,14.00
+2025-08-23,Barba,Serviço,Lucas,Cartão de débito,44.00,6.00
+2025-08-23,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-08-25,Corte + Barba,Serviço,Lucas,Pix,76.50,14.00
+2025-08-25,Shampoo masculino,Produto,Lucas,Pix,34.90,16.00
+2025-08-26,Corte social,Serviço,Lucas,Dinheiro,45.00,8.00
+2025-08-26,Corte + Barba,Serviço,Thiago,Cartão de crédito,85.00,14.00
+2025-08-26,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-08-27,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-08-27,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-08-28,Sobrancelha,Serviço,Diego,Cartão de débito,22.50,3.00
+2025-08-28,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-08-28,Corte + Barba,Serviço,Lucas,Pix,93.50,14.00
+2025-08-28,Pigmentação,Serviço,Diego,Cartão de débito,77.00,22.00
+2025-08-28,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-08-28,Pigmentação,Serviço,Diego,Cartão de crédito,70.00,22.00
+2025-08-28,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-08-29,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-08-29,Corte degradê,Serviço,Lucas,Dinheiro,60.50,9.00
+2025-08-29,Corte social,Serviço,Diego,Dinheiro,45.00,8.00
+2025-08-29,Barba,Serviço,Rafael,Pix,44.00,6.00
+2025-08-29,Pomada modeladora,Produto,Lucas,Dinheiro,49.90,24.00
+2025-08-29,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-08-29,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-08-30,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-08-30,Corte social,Serviço,Diego,Cartão de crédito,49.50,8.00
+2025-08-30,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-08-30,Corte social,Serviço,Lucas,Cartão de débito,49.50,8.00
+2025-08-30,Corte + Barba,Serviço,Thiago,Dinheiro,85.00,14.00
+2025-08-30,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-08-30,Corte social,Serviço,Rafael,Cartão de débito,40.50,8.00
+2025-08-30,Barba,Serviço,Lucas,Dinheiro,44.00,6.00
+2025-08-30,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-08-30,Corte social,Serviço,Diego,Cartão de crédito,40.50,8.00
+2025-09-01,Corte social,Serviço,Rafael,Cartão de débito,49.50,8.00
+2025-09-01,Corte degradê,Serviço,Rafael,Cartão de débito,60.50,9.00
+2025-09-01,Corte degradê,Serviço,Rafael,Dinheiro,49.50,9.00
+2025-09-01,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-09-02,Corte + Barba,Serviço,Rafael,Cartão de crédito,93.50,14.00
+2025-09-02,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-09-03,Corte social,Serviço,Rafael,Cartão de crédito,40.50,8.00
+2025-09-03,Barba,Serviço,Rafael,Cartão de débito,36.00,6.00
+2025-09-03,Pomada modeladora,Produto,Rafael,Dinheiro,49.90,24.00
+2025-09-03,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-09-03,Sobrancelha,Serviço,Rafael,Cartão de crédito,25.00,3.00
+2025-09-03,Barba,Serviço,Lucas,Dinheiro,36.00,6.00
+2025-09-04,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-09-04,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-09-04,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-09-04,Corte degradê,Serviço,Lucas,Pix,49.50,9.00
+2025-09-04,Corte degradê,Serviço,Thiago,Cartão de crédito,60.50,9.00
+2025-09-04,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-09-04,Corte degradê,Serviço,Rafael,Cartão de débito,49.50,9.00
+2025-09-05,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-09-05,Pomada modeladora,Produto,Diego,Cartão de débito,49.90,24.00
+2025-09-05,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-09-05,Sobrancelha,Serviço,Lucas,Pix,25.00,3.00
+2025-09-05,Corte + Barba,Serviço,Thiago,Cartão de débito,76.50,14.00
+2025-09-05,Sobrancelha,Serviço,Thiago,Cartão de crédito,22.50,3.00
+2025-09-05,Corte + Barba,Serviço,Lucas,Cartão de crédito,85.00,14.00
+2025-09-05,Barba,Serviço,Diego,Cartão de débito,44.00,6.00
+2025-09-06,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-09-06,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-09-06,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-09-06,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-09-06,Corte social,Serviço,Lucas,Cartão de crédito,49.50,8.00
+2025-09-06,Shampoo masculino,Produto,Lucas,Pix,34.90,16.00
+2025-09-06,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-09-06,Corte social,Serviço,Diego,Cartão de débito,45.00,8.00
+2025-09-06,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-09-08,Corte social,Serviço,Thiago,Pix,49.50,8.00
+2025-09-08,Corte + Barba,Serviço,Diego,Pix,93.50,14.00
+2025-09-09,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-09-09,Pomada modeladora,Produto,Diego,Cartão de débito,54.89,24.00
+2025-09-09,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-09-09,Pomada modeladora,Produto,Rafael,Pix,49.90,24.00
+2025-09-10,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-09-10,Pigmentação,Serviço,Diego,Pix,70.00,22.00
+2025-09-10,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-09-10,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-09-11,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-09-11,Barba,Serviço,Rafael,Dinheiro,36.00,6.00
+2025-09-11,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-09-11,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-09-11,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-09-11,Sobrancelha,Serviço,Rafael,Cartão de crédito,27.50,3.00
+2025-09-11,Corte + Barba,Serviço,Thiago,Pix,93.50,14.00
+2025-09-12,Óleo para barba,Produto,Diego,Pix,43.89,18.00
+2025-09-12,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-09-12,Pomada modeladora,Produto,Lucas,Cartão de crédito,49.90,24.00
+2025-09-12,Corte social,Serviço,Diego,Cartão de débito,49.50,8.00
+2025-09-12,Barba,Serviço,Rafael,Cartão de crédito,36.00,6.00
+2025-09-12,Pomada modeladora,Produto,Lucas,Cartão de débito,54.89,24.00
+2025-09-12,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-09-13,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-09-13,Pigmentação,Serviço,Diego,Cartão de débito,70.00,22.00
+2025-09-13,Pomada modeladora,Produto,Rafael,Pix,54.89,24.00
+2025-09-13,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-09-13,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-09-13,Corte + Barba,Serviço,Diego,Pix,76.50,14.00
+2025-09-13,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-09-15,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-09-15,Sobrancelha,Serviço,Diego,Cartão de crédito,25.00,3.00
+2025-09-16,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-09-16,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-09-16,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-09-16,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-09-17,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-09-17,Barba,Serviço,Rafael,Dinheiro,36.00,6.00
+2025-09-17,Corte social,Serviço,Lucas,Cartão de crédito,40.50,8.00
+2025-09-18,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-09-18,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-09-18,Barba,Serviço,Thiago,Cartão de crédito,40.00,6.00
+2025-09-18,Óleo para barba,Produto,Thiago,Pix,39.90,18.00
+2025-09-18,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-09-18,Barba,Serviço,Thiago,Cartão de crédito,44.00,6.00
+2025-09-18,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-09-19,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-09-19,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-09-19,Corte + Barba,Serviço,Diego,Cartão de débito,76.50,14.00
+2025-09-19,Barba,Serviço,Diego,Dinheiro,44.00,6.00
+2025-09-19,Corte degradê,Serviço,Lucas,Cartão de crédito,60.50,9.00
+2025-09-19,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-09-20,Barba,Serviço,Rafael,Dinheiro,44.00,6.00
+2025-09-20,Pigmentação,Serviço,Lucas,Cartão de débito,70.00,22.00
+2025-09-20,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-09-20,Corte + Barba,Serviço,Lucas,Cartão de crédito,85.00,14.00
+2025-09-20,Corte degradê,Serviço,Lucas,Cartão de crédito,60.50,9.00
+2025-09-20,Corte social,Serviço,Thiago,Dinheiro,45.00,8.00
+2025-09-20,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-09-22,Barba,Serviço,Thiago,Pix,36.00,6.00
+2025-09-22,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-09-23,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-09-24,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-09-24,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-09-24,Corte social,Serviço,Diego,Cartão de débito,49.50,8.00
+2025-09-24,Corte social,Serviço,Thiago,Cartão de crédito,40.50,8.00
+2025-09-24,Barba,Serviço,Lucas,Cartão de débito,44.00,6.00
+2025-09-24,Corte degradê,Serviço,Diego,Dinheiro,55.00,9.00
+2025-09-25,Sobrancelha,Serviço,Rafael,Cartão de débito,25.00,3.00
+2025-09-25,Barba,Serviço,Rafael,Cartão de crédito,40.00,6.00
+2025-09-25,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-09-25,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-09-25,Corte degradê,Serviço,Thiago,Cartão de crédito,49.50,9.00
+2025-09-25,Corte + Barba,Serviço,Thiago,Pix,76.50,14.00
+2025-09-25,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-09-26,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-09-26,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-09-26,Corte + Barba,Serviço,Lucas,Pix,85.00,14.00
+2025-09-26,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-09-26,Pigmentação,Serviço,Thiago,Cartão de crédito,70.00,22.00
+2025-09-26,Sobrancelha,Serviço,Rafael,Dinheiro,25.00,3.00
+2025-09-26,Corte social,Serviço,Rafael,Cartão de crédito,40.50,8.00
+2025-09-26,Balm pós-barba,Produto,Diego,Pix,49.39,20.00
+2025-09-26,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-09-27,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-09-27,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-09-27,Corte degradê,Serviço,Diego,Cartão de débito,60.50,9.00
+2025-09-27,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-09-27,Shampoo masculino,Produto,Diego,Cartão de crédito,34.90,16.00
+2025-09-27,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-09-27,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-09-27,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-09-27,Óleo para barba,Produto,Thiago,Cartão de crédito,39.90,18.00
+2025-09-27,Sobrancelha,Serviço,Rafael,Pix,22.50,3.00
+2025-09-29,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-09-29,Corte degradê,Serviço,Thiago,Dinheiro,55.00,9.00
+2025-09-30,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-09-30,Corte social,Serviço,Thiago,Dinheiro,45.00,8.00
+2025-09-30,Corte + Barba,Serviço,Rafael,Pix,76.50,14.00
+2025-09-30,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-09-30,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-10-01,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-10-01,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-10-02,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-10-02,Corte degradê,Serviço,Lucas,Cartão de crédito,60.50,9.00
+2025-10-02,Corte social,Serviço,Rafael,Cartão de crédito,49.50,8.00
+2025-10-03,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-10-03,Barba,Serviço,Diego,Pix,36.00,6.00
+2025-10-03,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-10-03,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-10-03,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-10-03,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-10-03,Pigmentação,Serviço,Diego,Pix,77.00,22.00
+2025-10-03,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-10-03,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-10-04,Barba,Serviço,Thiago,Cartão de crédito,44.00,6.00
+2025-10-04,Corte degradê,Serviço,Thiago,Pix,60.50,9.00
+2025-10-04,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-10-04,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-10-04,Corte social,Serviço,Rafael,Dinheiro,40.50,8.00
+2025-10-04,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-10-04,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-10-04,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-10-06,Balm pós-barba,Produto,Thiago,Pix,44.90,20.00
+2025-10-06,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-10-06,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-10-07,Pigmentação,Serviço,Rafael,Cartão de débito,63.00,22.00
+2025-10-07,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-10-07,Corte social,Serviço,Diego,Dinheiro,40.50,8.00
+2025-10-08,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-10-08,Corte + Barba,Serviço,Diego,Pix,93.50,14.00
+2025-10-08,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-10-08,Corte + Barba,Serviço,Rafael,Pix,76.50,14.00
+2025-10-08,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-10-09,Corte social,Serviço,Diego,Cartão de crédito,40.50,8.00
+2025-10-09,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-10-09,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-10-09,Shampoo masculino,Produto,Rafael,Cartão de crédito,31.41,16.00
+2025-10-10,Pigmentação,Serviço,Diego,Pix,70.00,22.00
+2025-10-10,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-10-10,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-10-10,Pomada modeladora,Produto,Thiago,Cartão de crédito,49.90,24.00
+2025-10-10,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-10-10,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-10-10,Pomada modeladora,Produto,Rafael,Cartão de crédito,54.89,24.00
+2025-10-10,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-10-10,Corte + Barba,Serviço,Diego,Pix,93.50,14.00
+2025-10-11,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-10-11,Corte + Barba,Serviço,Thiago,Pix,93.50,14.00
+2025-10-11,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-10-11,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-10-11,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-10-11,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-10-11,Sobrancelha,Serviço,Diego,Cartão de débito,25.00,3.00
+2025-10-13,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-10-13,Óleo para barba,Produto,Thiago,Dinheiro,39.90,18.00
+2025-10-14,Corte degradê,Serviço,Diego,Cartão de débito,49.50,9.00
+2025-10-15,Sobrancelha,Serviço,Lucas,Pix,22.50,3.00
+2025-10-15,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-10-15,Corte social,Serviço,Rafael,Cartão de débito,49.50,8.00
+2025-10-15,Barba,Serviço,Rafael,Cartão de crédito,40.00,6.00
+2025-10-15,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-10-16,Corte + Barba,Serviço,Diego,Cartão de crédito,93.50,14.00
+2025-10-16,Corte + Barba,Serviço,Rafael,Pix,76.50,14.00
+2025-10-16,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-10-17,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-10-17,Balm pós-barba,Produto,Diego,Cartão de crédito,44.90,20.00
+2025-10-17,Sobrancelha,Serviço,Thiago,Cartão de crédito,25.00,3.00
+2025-10-17,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-10-17,Shampoo masculino,Produto,Lucas,Pix,34.90,16.00
+2025-10-17,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-10-17,Balm pós-barba,Produto,Rafael,Dinheiro,44.90,20.00
+2025-10-17,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-10-17,Corte + Barba,Serviço,Lucas,Cartão de crédito,85.00,14.00
+2025-10-18,Óleo para barba,Produto,Rafael,Cartão de crédito,39.90,18.00
+2025-10-18,Corte social,Serviço,Diego,Cartão de crédito,45.00,8.00
+2025-10-18,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-10-18,Pomada modeladora,Produto,Thiago,Cartão de débito,44.91,24.00
+2025-10-18,Corte social,Serviço,Thiago,Pix,49.50,8.00
+2025-10-18,Barba,Serviço,Thiago,Cartão de crédito,36.00,6.00
+2025-10-18,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-10-18,Pomada modeladora,Produto,Diego,Cartão de débito,49.90,24.00
+2025-10-18,Sobrancelha,Serviço,Thiago,Cartão de débito,25.00,3.00
+2025-10-18,Óleo para barba,Produto,Rafael,Cartão de crédito,39.90,18.00
+2025-10-18,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-10-20,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-10-21,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-10-21,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-10-21,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-10-21,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-10-21,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-10-22,Balm pós-barba,Produto,Rafael,Pix,49.39,20.00
+2025-10-22,Corte + Barba,Serviço,Thiago,Cartão de crédito,85.00,14.00
+2025-10-22,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-10-22,Corte degradê,Serviço,Thiago,Cartão de débito,60.50,9.00
+2025-10-22,Corte social,Serviço,Thiago,Dinheiro,45.00,8.00
+2025-10-22,Corte degradê,Serviço,Diego,Dinheiro,55.00,9.00
+2025-10-23,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-10-23,Corte social,Serviço,Rafael,Cartão de crédito,40.50,8.00
+2025-10-23,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-10-23,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-10-24,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-10-24,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-10-24,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-10-24,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-10-24,Óleo para barba,Produto,Diego,Pix,35.91,18.00
+2025-10-24,Sobrancelha,Serviço,Lucas,Pix,25.00,3.00
+2025-10-24,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-10-24,Shampoo masculino,Produto,Lucas,Cartão de crédito,31.41,16.00
+2025-10-24,Barba,Serviço,Rafael,Cartão de crédito,36.00,6.00
+2025-10-25,Barba,Serviço,Rafael,Dinheiro,36.00,6.00
+2025-10-25,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-10-25,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-10-25,Balm pós-barba,Produto,Rafael,Pix,49.39,20.00
+2025-10-25,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-10-25,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-10-25,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-10-25,Corte degradê,Serviço,Lucas,Cartão de crédito,60.50,9.00
+2025-10-25,Corte degradê,Serviço,Rafael,Dinheiro,60.50,9.00
+2025-10-25,Pomada modeladora,Produto,Diego,Pix,49.90,24.00
+2025-10-27,Barba,Serviço,Lucas,Pix,40.00,6.00
+2025-10-28,Pomada modeladora,Produto,Lucas,Dinheiro,49.90,24.00
+2025-10-28,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-10-28,Barba,Serviço,Rafael,Cartão de débito,36.00,6.00
+2025-10-28,Corte social,Serviço,Thiago,Cartão de débito,40.50,8.00
+2025-10-28,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-10-29,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-10-29,Corte + Barba,Serviço,Thiago,Cartão de crédito,93.50,14.00
+2025-10-29,Barba,Serviço,Rafael,Cartão de crédito,44.00,6.00
+2025-10-29,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-10-30,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-10-30,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-10-30,Corte + Barba,Serviço,Lucas,Dinheiro,76.50,14.00
+2025-10-30,Corte social,Serviço,Thiago,Pix,45.00,8.00
+2025-10-30,Óleo para barba,Produto,Lucas,Cartão de crédito,39.90,18.00
+2025-10-30,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-10-31,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-10-31,Óleo para barba,Produto,Diego,Cartão de crédito,43.89,18.00
+2025-10-31,Pomada modeladora,Produto,Diego,Cartão de crédito,44.91,24.00
+2025-10-31,Sobrancelha,Serviço,Lucas,Pix,22.50,3.00
+2025-10-31,Barba,Serviço,Diego,Cartão de crédito,36.00,6.00
+2025-11-01,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-11-01,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-11-01,Pomada modeladora,Produto,Lucas,Cartão de crédito,54.89,24.00
+2025-11-01,Barba,Serviço,Thiago,Pix,36.00,6.00
+2025-11-01,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-11-01,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-11-01,Pomada modeladora,Produto,Rafael,Pix,49.90,24.00
+2025-11-03,Corte + Barba,Serviço,Rafael,Cartão de débito,76.50,14.00
+2025-11-04,Corte social,Serviço,Thiago,Dinheiro,45.00,8.00
+2025-11-04,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-11-04,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-11-05,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-11-05,Corte degradê,Serviço,Thiago,Dinheiro,55.00,9.00
+2025-11-05,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-11-06,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-11-06,Corte degradê,Serviço,Thiago,Cartão de crédito,49.50,9.00
+2025-11-06,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-11-06,Barba,Serviço,Rafael,Cartão de crédito,36.00,6.00
+2025-11-07,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-11-07,Barba,Serviço,Rafael,Pix,36.00,6.00
+2025-11-07,Barba,Serviço,Rafael,Dinheiro,44.00,6.00
+2025-11-07,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-11-07,Corte degradê,Serviço,Diego,Cartão de crédito,60.50,9.00
+2025-11-07,Shampoo masculino,Produto,Diego,Pix,38.39,16.00
+2025-11-07,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-11-07,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-11-07,Corte degradê,Serviço,Thiago,Pix,49.50,9.00
+2025-11-08,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-11-08,Corte social,Serviço,Lucas,Cartão de crédito,49.50,8.00
+2025-11-08,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-11-08,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-11-08,Corte social,Serviço,Diego,Cartão de débito,49.50,8.00
+2025-11-08,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-11-08,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-11-08,Barba,Serviço,Thiago,Pix,36.00,6.00
+2025-11-08,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-11-08,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-11-08,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-11-10,Corte + Barba,Serviço,Thiago,Pix,76.50,14.00
+2025-11-10,Corte + Barba,Serviço,Lucas,Cartão de débito,93.50,14.00
+2025-11-11,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-11-11,Corte degradê,Serviço,Thiago,Cartão de crédito,49.50,9.00
+2025-11-12,Pomada modeladora,Produto,Lucas,Cartão de crédito,54.89,24.00
+2025-11-12,Pigmentação,Serviço,Lucas,Pix,63.00,22.00
+2025-11-12,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-11-12,Barba,Serviço,Thiago,Cartão de débito,40.00,6.00
+2025-11-12,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-11-13,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-11-13,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-11-13,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-11-13,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-11-13,Corte social,Serviço,Thiago,Dinheiro,40.50,8.00
+2025-11-13,Corte degradê,Serviço,Thiago,Dinheiro,49.50,9.00
+2025-11-14,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-11-14,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-11-14,Balm pós-barba,Produto,Thiago,Pix,49.39,20.00
+2025-11-14,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-11-14,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-11-14,Barba,Serviço,Diego,Cartão de débito,36.00,6.00
+2025-11-15,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-11-15,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-11-15,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-11-15,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-11-15,Barba,Serviço,Rafael,Cartão de crédito,44.00,6.00
+2025-11-15,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-11-15,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-11-17,Barba,Serviço,Rafael,Cartão de crédito,36.00,6.00
+2025-11-17,Corte + Barba,Serviço,Diego,Pix,76.50,14.00
+2025-11-18,Corte social,Serviço,Lucas,Cartão de crédito,49.50,8.00
+2025-11-18,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-11-18,Pigmentação,Serviço,Rafael,Dinheiro,77.00,22.00
+2025-11-18,Corte + Barba,Serviço,Rafael,Cartão de débito,93.50,14.00
+2025-11-19,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-11-19,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-11-19,Pomada modeladora,Produto,Lucas,Pix,49.90,24.00
+2025-11-19,Corte + Barba,Serviço,Thiago,Cartão de débito,85.00,14.00
+2025-11-19,Corte degradê,Serviço,Rafael,Pix,49.50,9.00
+2025-11-20,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-11-20,Barba,Serviço,Rafael,Cartão de débito,44.00,6.00
+2025-11-20,Pigmentação,Serviço,Diego,Pix,70.00,22.00
+2025-11-20,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-11-20,Barba,Serviço,Rafael,Cartão de crédito,44.00,6.00
+2025-11-20,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-11-21,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-11-21,Corte + Barba,Serviço,Thiago,Cartão de débito,76.50,14.00
+2025-11-21,Sobrancelha,Serviço,Diego,Cartão de crédito,22.50,3.00
+2025-11-21,Barba,Serviço,Rafael,Dinheiro,40.00,6.00
+2025-11-21,Corte social,Serviço,Thiago,Cartão de crédito,40.50,8.00
+2025-11-21,Pigmentação,Serviço,Diego,Cartão de crédito,70.00,22.00
+2025-11-21,Corte social,Serviço,Lucas,Dinheiro,45.00,8.00
+2025-11-21,Barba,Serviço,Thiago,Cartão de crédito,36.00,6.00
+2025-11-22,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-11-22,Corte social,Serviço,Rafael,Cartão de débito,45.00,8.00
+2025-11-22,Corte + Barba,Serviço,Thiago,Dinheiro,85.00,14.00
+2025-11-22,Balm pós-barba,Produto,Rafael,Dinheiro,49.39,20.00
+2025-11-22,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-11-22,Pomada modeladora,Produto,Rafael,Cartão de crédito,44.91,24.00
+2025-11-22,Shampoo masculino,Produto,Lucas,Cartão de débito,31.41,16.00
+2025-11-22,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-11-22,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-11-22,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-11-24,Sobrancelha,Serviço,Rafael,Cartão de débito,25.00,3.00
+2025-11-24,Corte social,Serviço,Rafael,Pix,40.50,8.00
+2025-11-25,Barba,Serviço,Rafael,Cartão de crédito,40.00,6.00
+2025-11-25,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-11-25,Óleo para barba,Produto,Rafael,Cartão de crédito,43.89,18.00
+2025-11-25,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-11-26,Barba,Serviço,Diego,Cartão de débito,44.00,6.00
+2025-11-26,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-11-26,Corte degradê,Serviço,Diego,Cartão de débito,49.50,9.00
+2025-11-26,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-11-26,Corte + Barba,Serviço,Lucas,Dinheiro,93.50,14.00
+2025-11-27,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-11-27,Corte social,Serviço,Thiago,Cartão de crédito,40.50,8.00
+2025-11-27,Barba,Serviço,Rafael,Pix,44.00,6.00
+2025-11-27,Corte + Barba,Serviço,Diego,Dinheiro,85.00,14.00
+2025-11-27,Barba,Serviço,Diego,Dinheiro,40.00,6.00
+2025-11-28,Corte degradê,Serviço,Thiago,Cartão de crédito,49.50,9.00
+2025-11-28,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-11-28,Barba,Serviço,Rafael,Dinheiro,44.00,6.00
+2025-11-28,Pigmentação,Serviço,Rafael,Cartão de crédito,77.00,22.00
+2025-11-28,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-11-28,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-11-28,Corte + Barba,Serviço,Rafael,Cartão de crédito,93.50,14.00
+2025-11-29,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-11-29,Corte + Barba,Serviço,Rafael,Cartão de crédito,85.00,14.00
+2025-11-29,Corte social,Serviço,Lucas,Cartão de crédito,40.50,8.00
+2025-11-29,Sobrancelha,Serviço,Thiago,Pix,25.00,3.00
+2025-11-29,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-11-29,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-11-29,Pigmentação,Serviço,Rafael,Pix,63.00,22.00
+2025-11-29,Corte degradê,Serviço,Rafael,Cartão de crédito,60.50,9.00
+2025-12-01,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-12-01,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-12-01,Barba,Serviço,Rafael,Cartão de crédito,36.00,6.00
+2025-12-01,Corte degradê,Serviço,Thiago,Cartão de crédito,55.00,9.00
+2025-12-02,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-12-02,Barba,Serviço,Thiago,Cartão de débito,40.00,6.00
+2025-12-02,Corte + Barba,Serviço,Thiago,Cartão de crédito,93.50,14.00
+2025-12-02,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-12-03,Sobrancelha,Serviço,Diego,Cartão de crédito,22.50,3.00
+2025-12-03,Corte + Barba,Serviço,Rafael,Pix,85.00,14.00
+2025-12-03,Corte social,Serviço,Thiago,Pix,40.50,8.00
+2025-12-03,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-12-04,Corte social,Serviço,Rafael,Cartão de crédito,49.50,8.00
+2025-12-04,Pomada modeladora,Produto,Thiago,Pix,54.89,24.00
+2025-12-04,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-12-04,Óleo para barba,Produto,Lucas,Pix,39.90,18.00
+2025-12-04,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-12-05,Corte + Barba,Serviço,Diego,Dinheiro,85.00,14.00
+2025-12-05,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-12-05,Shampoo masculino,Produto,Thiago,Pix,34.90,16.00
+2025-12-05,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-12-05,Barba,Serviço,Lucas,Cartão de débito,36.00,6.00
+2025-12-05,Corte social,Serviço,Rafael,Cartão de débito,40.50,8.00
+2025-12-05,Corte + Barba,Serviço,Lucas,Pix,76.50,14.00
+2025-12-05,Barba,Serviço,Thiago,Pix,36.00,6.00
+2025-12-05,Corte + Barba,Serviço,Diego,Cartão de crédito,85.00,14.00
+2025-12-05,Óleo para barba,Produto,Diego,Pix,39.90,18.00
+2025-12-06,Barba,Serviço,Diego,Cartão de crédito,36.00,6.00
+2025-12-06,Corte + Barba,Serviço,Diego,Dinheiro,76.50,14.00
+2025-12-06,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-12-06,Shampoo masculino,Produto,Diego,Cartão de débito,31.41,16.00
+2025-12-06,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-12-06,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-12-06,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-12-06,Corte degradê,Serviço,Lucas,Pix,49.50,9.00
+2025-12-06,Corte social,Serviço,Rafael,Cartão de débito,40.50,8.00
+2025-12-06,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-12-06,Barba,Serviço,Diego,Cartão de débito,40.00,6.00
+2025-12-08,Shampoo masculino,Produto,Rafael,Pix,31.41,16.00
+2025-12-08,Pigmentação,Serviço,Diego,Pix,63.00,22.00
+2025-12-08,Barba,Serviço,Diego,Cartão de crédito,44.00,6.00
+2025-12-08,Sobrancelha,Serviço,Thiago,Pix,25.00,3.00
+2025-12-09,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-12-09,Pomada modeladora,Produto,Rafael,Cartão de débito,54.89,24.00
+2025-12-10,Corte social,Serviço,Lucas,Cartão de débito,40.50,8.00
+2025-12-10,Corte social,Serviço,Rafael,Cartão de crédito,49.50,8.00
+2025-12-10,Pigmentação,Serviço,Rafael,Cartão de crédito,63.00,22.00
+2025-12-10,Barba,Serviço,Thiago,Pix,36.00,6.00
+2025-12-10,Pigmentação,Serviço,Diego,Dinheiro,70.00,22.00
+2025-12-11,Barba,Serviço,Lucas,Cartão de débito,40.00,6.00
+2025-12-11,Corte + Barba,Serviço,Rafael,Pix,93.50,14.00
+2025-12-11,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-12-11,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-12-11,Corte social,Serviço,Diego,Pix,49.50,8.00
+2025-12-11,Pomada modeladora,Produto,Rafael,Pix,44.91,24.00
+2025-12-11,Corte social,Serviço,Lucas,Pix,49.50,8.00
+2025-12-11,Pigmentação,Serviço,Thiago,Pix,70.00,22.00
+2025-12-11,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-12-12,Barba,Serviço,Diego,Cartão de débito,36.00,6.00
+2025-12-12,Barba,Serviço,Thiago,Cartão de débito,36.00,6.00
+2025-12-12,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-12-12,Balm pós-barba,Produto,Thiago,Cartão de débito,40.41,20.00
+2025-12-12,Balm pós-barba,Produto,Rafael,Cartão de débito,49.39,20.00
+2025-12-12,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-12-12,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-12-12,Óleo para barba,Produto,Thiago,Pix,35.91,18.00
+2025-12-12,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-12-13,Corte social,Serviço,Lucas,Pix,40.50,8.00
+2025-12-13,Corte + Barba,Serviço,Diego,Pix,85.00,14.00
+2025-12-13,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-12-13,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-12-13,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-12-13,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-12-13,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-12-13,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-12-13,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-12-13,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-12-13,Sobrancelha,Serviço,Diego,Cartão de débito,25.00,3.00
+2025-12-13,Corte social,Serviço,Thiago,Cartão de débito,45.00,8.00
+2025-12-13,Barba,Serviço,Lucas,Cartão de crédito,44.00,6.00
+2025-12-13,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-12-15,Sobrancelha,Serviço,Diego,Cartão de débito,25.00,3.00
+2025-12-15,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-12-15,Corte degradê,Serviço,Rafael,Dinheiro,60.50,9.00
+2025-12-15,Óleo para barba,Produto,Lucas,Pix,43.89,18.00
+2025-12-16,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-12-16,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-12-17,Corte degradê,Serviço,Rafael,Cartão de débito,55.00,9.00
+2025-12-17,Corte + Barba,Serviço,Lucas,Pix,85.00,14.00
+2025-12-17,Corte degradê,Serviço,Rafael,Cartão de crédito,49.50,9.00
+2025-12-17,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-12-18,Shampoo masculino,Produto,Thiago,Cartão de débito,34.90,16.00
+2025-12-18,Corte degradê,Serviço,Thiago,Cartão de débito,55.00,9.00
+2025-12-18,Corte social,Serviço,Diego,Cartão de crédito,40.50,8.00
+2025-12-18,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-12-18,Óleo para barba,Produto,Diego,Pix,43.89,18.00
+2025-12-19,Barba,Serviço,Thiago,Pix,40.00,6.00
+2025-12-19,Óleo para barba,Produto,Lucas,Pix,39.90,18.00
+2025-12-19,Corte degradê,Serviço,Rafael,Pix,60.50,9.00
+2025-12-19,Barba,Serviço,Diego,Cartão de débito,36.00,6.00
+2025-12-19,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-12-19,Corte degradê,Serviço,Lucas,Cartão de débito,60.50,9.00
+2025-12-19,Corte + Barba,Serviço,Diego,Cartão de débito,85.00,14.00
+2025-12-19,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-12-20,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-12-20,Corte + Barba,Serviço,Lucas,Cartão de crédito,93.50,14.00
+2025-12-20,Corte degradê,Serviço,Rafael,Cartão de débito,49.50,9.00
+2025-12-20,Corte social,Serviço,Lucas,Pix,45.00,8.00
+2025-12-20,Shampoo masculino,Produto,Rafael,Pix,31.41,16.00
+2025-12-20,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-12-20,Barba,Serviço,Diego,Cartão de crédito,40.00,6.00
+2025-12-20,Óleo para barba,Produto,Diego,Pix,39.90,18.00
+2025-12-20,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-12-20,Pigmentação,Serviço,Thiago,Pix,77.00,22.00
+2025-12-20,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-12-20,Barba,Serviço,Diego,Pix,44.00,6.00
+2025-12-20,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-12-22,Corte degradê,Serviço,Thiago,Pix,55.00,9.00
+2025-12-22,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-12-22,Corte social,Serviço,Rafael,Dinheiro,49.50,8.00
+2025-12-22,Sobrancelha,Serviço,Rafael,Pix,25.00,3.00
+2025-12-23,Barba,Serviço,Rafael,Pix,40.00,6.00
+2025-12-23,Barba,Serviço,Thiago,Dinheiro,36.00,6.00
+2025-12-23,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-12-23,Corte degradê,Serviço,Diego,Cartão de crédito,49.50,9.00
+2025-12-24,Óleo para barba,Produto,Rafael,Dinheiro,39.90,18.00
+2025-12-24,Barba,Serviço,Diego,Cartão de débito,44.00,6.00
+2025-12-24,Corte degradê,Serviço,Lucas,Cartão de débito,55.00,9.00
+2025-12-24,Balm pós-barba,Produto,Thiago,Cartão de débito,44.90,20.00
+2025-12-24,Óleo para barba,Produto,Thiago,Cartão de débito,39.90,18.00
+2025-12-25,Corte social,Serviço,Rafael,Pix,49.50,8.00
+2025-12-25,Barba,Serviço,Diego,Pix,40.00,6.00
+2025-12-25,Corte social,Serviço,Diego,Pix,45.00,8.00
+2025-12-25,Óleo para barba,Produto,Rafael,Pix,39.90,18.00
+2025-12-25,Sobrancelha,Serviço,Lucas,Pix,22.50,3.00
+2025-12-26,Corte degradê,Serviço,Diego,Pix,60.50,9.00
+2025-12-26,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-12-26,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-12-26,Corte degradê,Serviço,Lucas,Pix,55.00,9.00
+2025-12-26,Corte + Barba,Serviço,Thiago,Pix,85.00,14.00
+2025-12-26,Corte degradê,Serviço,Thiago,Dinheiro,55.00,9.00
+2025-12-26,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-12-26,Corte social,Serviço,Rafael,Dinheiro,45.00,8.00
+2025-12-26,Barba,Serviço,Rafael,Dinheiro,40.00,6.00
+2025-12-26,Corte + Barba,Serviço,Rafael,Cartão de crédito,76.50,14.00
+2025-12-26,Corte degradê,Serviço,Diego,Cartão de débito,55.00,9.00
+2025-12-27,Corte social,Serviço,Rafael,Cartão de crédito,45.00,8.00
+2025-12-27,Sobrancelha,Serviço,Lucas,Pix,25.00,3.00
+2025-12-27,Barba,Serviço,Rafael,Cartão de débito,40.00,6.00
+2025-12-27,Corte social,Serviço,Lucas,Cartão de débito,45.00,8.00
+2025-12-27,Corte degradê,Serviço,Diego,Cartão de crédito,55.00,9.00
+2025-12-27,Corte + Barba,Serviço,Rafael,Cartão de débito,85.00,14.00
+2025-12-27,Corte degradê,Serviço,Diego,Pix,49.50,9.00
+2025-12-27,Corte degradê,Serviço,Lucas,Cartão de crédito,55.00,9.00
+2025-12-27,Corte degradê,Serviço,Diego,Cartão de débito,49.50,9.00
+2025-12-27,Corte social,Serviço,Rafael,Pix,45.00,8.00
+2025-12-27,Corte degradê,Serviço,Diego,Pix,55.00,9.00
+2025-12-27,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-12-29,Barba,Serviço,Thiago,Cartão de crédito,40.00,6.00
+2025-12-30,Barba,Serviço,Lucas,Cartão de crédito,40.00,6.00
+2025-12-30,Corte degradê,Serviço,Rafael,Cartão de crédito,55.00,9.00
+2025-12-30,Sobrancelha,Serviço,Rafael,Pix,22.50,3.00
+2025-12-31,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-12-31,Corte social,Serviço,Thiago,Cartão de crédito,45.00,8.00
+2025-12-31,Corte + Barba,Serviço,Lucas,Cartão de débito,93.50,14.00
+2025-12-31,Corte + Barba,Serviço,Diego,Dinheiro,76.50,14.00
+2025-12-31,Corte social,Serviço,Lucas,Cartão de crédito,45.00,8.00
+2025-12-31,Corte degradê,Serviço,Rafael,Pix,55.00,9.00
+2025-12-31,Balm pós-barba,Produto,Thiago,Pix,49.39,20.00
